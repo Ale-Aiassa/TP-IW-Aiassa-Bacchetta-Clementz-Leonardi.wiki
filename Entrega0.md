@@ -1,6 +1,7 @@
 ## Revisión previa
 ### Puesto 1: Grupo 7 - Trabajos Finales UCSE
 **Positivo:** Cumple con las expectativas y aun esta funcional la sección de registro. Tampoco existe un sitio relacionado en el ambiente universitario de UCSE.
+
 **Negativo:** Al realizar una publicación están como obligatorios una imagen y documento (que en nuestra opinión deberían ser campos opcionales).
 ### Puesto 2: Grupo 5 - Canjes
 **Positivo:** Posee una interfaz fácil de usar.
