@@ -7,23 +7,23 @@
 **Positivo:** Posee una interfaz fácil de usar.
 
 **Negativo:** El apartado de búsqueda por texto no funciona. Las imágenes de los artículos no son visibles.
-### Puesto 3: Grupo 6: Turnos Online
+### Puesto 3: Grupo 6 - Turnos Online
 **Positivo:** Posee una interfaz simple, además de que deja visualizar los profesionales sin necesidad de registrarse.
 
 **Negativo:** No funciona el registro. No hay opción de cancelar o modificar un turno existente (lo cual al ser un sitio centrado en abm de turnos es necesario).
-### Puesto 4: Grupo 3: Organización de eventos
+### Puesto 4: Grupo 3 - Organización de eventos
 **Positivo:** Conciso y apropiado para ser utilizado en diferentes ámbitos (laboral, informal, familiar, etc).
 
 **Negativo:** Da un error de autenticación al registrarse, al no haber eventos ya creados para buscar/no tener un link no podemos probar nada de la página.
-### Puesto 5: Grupo 4: Rafaela Colabora
+### Puesto 5: Grupo 4 - Rafaela Colabora
 **Positivo:** Idea filantrópica, interesante forma de combinar un sitio de noticias con interacción de usuarios.
 
 **Negativo:** El sitio no funciona.
-### Puesto 6: Grupo 1: Huellas a Casa
+### Puesto 6: Grupo 1 - Huellas a Casa
 **Positivo:** Si bien no es una idea novedosa sirve a una buena causa (lo cual opaca el primer punto mencionado).
 
 **Negativo:** No se llegó a hacer la página web. Ya existen sitios muy similares.
-### Puesto 7: Grupo 2: Compra-venta de Libros
+### Puesto 7: Grupo 2 - Compra-venta de Libros
 **Positivo:** El sistema se podría utilizar tanto en librerías o bibliotecas muy grandes como de forma particular.
 
 **Negativo:** No se llegó a hacer la página web. A primera vista no tiene nada que lo haga destacar de otros sitios de compra/venta ya conocidos.
