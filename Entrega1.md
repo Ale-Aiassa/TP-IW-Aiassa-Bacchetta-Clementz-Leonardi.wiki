@@ -99,6 +99,7 @@ Desventajas:
 # 3) Identificación de usuarios:
 ## Clases de Usuarios:
 Administrador: Puede crear, modificar, eliminar tanto usuarios como torneos y lugares que van a utilizarse de forma presencial para torneos.
+
 Usuario-Normal: Puede crear, modificar, eliminar torneos y lugares que van a utilizar de forma presencial para torneos si fueros creados por este, y también registrarse a torneos ya creados por otros usuarios.
 ## Perfiles de Usuarios:
 * Martin. 18 años. Es fanático de Dota 2 y juega junto a sus amigos hace años, después de tanto tiempo jugando de forma casual y aprender las mecánicas finalmente se decidieron a crear un equipo para comenzar a participar en torneos y jugar mas seriamente.
