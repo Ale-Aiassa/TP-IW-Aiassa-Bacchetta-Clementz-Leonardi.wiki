@@ -54,6 +54,18 @@ Desventajas:
 - Esta basado para un único juego.
 - Pueden ocurrir problemas en la conectividad por caídas de los servidores por motivos externos al usuario o servidores(La mayoría de los servidores son de Brasil).
 
+### REDES SOCIALES(Discord, Reddit, grupos de Facebook, etc).
+Ventajas:
+- Tiene mas alcance propagandístico(llega a mas personas, mas fácilmente).
+- Pueden realizarse torneos tanto como con fin de lucro, como sin fin de lucro.
+- La comunidad puede crecer de mejor forma a propaganda realizada gratuitamente(Streamers).
+
+Desventajas:
+- No posee su plataforma con servidores para realizar torneos.
+- La organización del torneo es una trabajo mas laborioso(fixture, inscripción, horarios, etc).
+- No posee forma de saber a que nivel pertenece cada equipo, a partir de esto es difícil balancear los partidos.
+
+
 ## Offline:
 
 ### TORNEOS REALIZADOS POR INSTITUCIONES EDUCATIVAS O BARRIALES
